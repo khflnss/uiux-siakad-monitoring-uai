@@ -25,12 +25,9 @@ Berdasarkan hasil riset tahap *Empathize* dan *Define*, desain ini berfokus pada
 * **Figma Prototype:** `[Tempel Link Figma di sini]`
 * **Laporan Lengkap:** Lihat di folder `/docs`
 
-## 🧑‍💻 Anggota Tim (Kelompok 3)
-* **Auliya Nisa Amanda Putri:** `[@username-github-kamu]`
-* **Fadli Ghafatul Hijriyah:** `[@username-github-fadli]`
-* **Nava Amanda:** `[@username-github-nava]`
-* **Shaquilla Azizah:** `[@username-github-shaquilla]`
-* **Shenia Putri:** `[@username-github-shenia]`
-
----
-*Program Studi Informatika — Universitas Al Azhar Indonesia (2025)*
+## 🧑‍💻 Anggota Tim
+* **Auliya:** `[@username-github-kamu]`
+* **Fadli:** `[@username-github-fadli]`
+* **Nava:** `[@username-github-nava]`
+* **Shaquilla:** `[@username-github-shaquilla]`
+* **Shenia:** `[@username-github-shenia]`
