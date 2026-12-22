@@ -26,7 +26,7 @@ Berdasarkan hasil riset tahap *Empathize* dan *Define*, desain ini berfokus pada
 * **Laporan Lengkap:** Lihat di folder `/docs`
 
 ## 🧑‍💻 Anggota Tim
-* **Auliya:** `@khflnss`
+* **Auliya:** `@(https://github.com/khflnss)`
 * **Fadli:** `[@username-github-fadli]`
 * **Nava:** `[@username-github-nava]`
 * **Shaquilla:** `[@username-github-shaquilla]`
