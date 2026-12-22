@@ -27,7 +27,7 @@ Berdasarkan hasil riset tahap *Empathize* dan *Define*, desain ini berfokus pada
 
 ## 🧑‍💻 Anggota Tim
 - **Auliya Nissa** ([@khflnss](https://github.com/khflnss))
-- **Shaquilla Azizah** ([@adhammmaula](https://github.com/adhammmaula))
+- **Shaquilla Azizah** ([@shazee-a](https://github.com/shazee-a))
 - **Fadli Gifathul** ([@username](https://github.com/username))
 - **Nava Amanda** ([@username](https://github.com/username))
 - **Shenia Putri** ([@username](https://github.com/username))
