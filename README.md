@@ -2,6 +2,8 @@
 
 ---
 
+#Anggota Kelompok : 
+
 ## 📌 Latar Belakang
 Sistem Informasi Akademik (SIAKAD) saat ini menghadapi kendala pada visualisasi data dan alur komunikasi. Dosen Wali kesulitan memantau ratusan mahasiswa bimbingan (terutama yang berisiko) karena tampilan masih didominasi tabel statis, sementara mahasiswa mengalami *academic anxiety* akibat minimnya transparansi nilai dan harus beralih ke WhatsApp untuk berkomunikasi.
 
